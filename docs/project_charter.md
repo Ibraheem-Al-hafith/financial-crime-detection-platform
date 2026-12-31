@@ -18,12 +18,16 @@ The system will process synthetic or appropriately licensed transaction data/eve
 
 This choice is provisional because a bank team lead may provide a more specific use case and requirements. Those materials, where authorized for use, should be reviewed before finalizing scope.
 
+## Users and workflow
+
+> To define on Day 1: who reviews alerts, what goes in, what comes out, and what the reviewer does next.
+
 ## Objectives
 
 1. Understand the financial-crime problem and its terminology.
 2. Define a clear, testable use case.
 3. Build a reliable transaction/event processing foundation.
-4. Implement and compare suitable detection approaches.
+4. Compare rules, supervised ML, anomaly detection, and their combinations.
 5. Preserve explainable signals and traceability.
 6. Evaluate detection quality and operational behavior.
 7. Demonstrate the system with reproducible documentation and a concise demo.
@@ -53,9 +57,9 @@ The project is successful when:
 - The use case, assumptions, and requirements are documented.
 - Data provenance, labels, and limitations are understood.
 - A reproducible pipeline processes the selected data.
-- At least one defensible detection baseline is evaluated.
-- Any additional detection approach is compared fairly.
+- The detection approaches are evaluated on one shared temporal split.
+- An event flows end to end: stream, detection, alert, case, feedback.
 - Alerts/signals can be inspected and traced to their inputs and versions.
 - Tests cover important shared/system behavior.
-- Operational behavior is measured where implemented.
+- Latency, throughput, and recovery are measured with stated conditions.
 - Documentation and demo accurately describe what exists and what remains out of scope.

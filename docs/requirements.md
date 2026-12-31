@@ -13,7 +13,11 @@
 | FR-05 | Produce one or more detection signals. | A documented baseline produces reproducible outputs. | Proposed |
 | FR-06 | Generate reviewable alerts or risk outputs. | Output includes identifiers, time, signal, and relevant explanation. | Proposed |
 | FR-07 | Support evaluation of detection quality. | Reproducible evaluation with clearly defined unit and split. | Proposed |
-| FR-08 | Expose system health and relevant operational metrics. | Health/metrics endpoint or equivalent, if included in final architecture. | Proposed |
+| FR-08 | Expose system health and relevant operational metrics. | Health and metrics endpoints. | Proposed |
+| FR-09 | Process transaction events from a stream. | Events reach a decision without manual steps; duplicates create no second decision. | Proposed |
+| FR-10 | Persist events, signals, decisions, and alerts. | Every alert traces to its source event and signals. | Proposed |
+| FR-11 | Manage alert/case states and investigation outcomes. | Invalid transitions rejected; unresolved is never treated as legitimate. | Proposed |
+| FR-12 | Version models and support rollback. | Each score traces to a model version and training run. | Proposed |
 
 ## Non-functional requirements
 
@@ -44,7 +48,7 @@
 3. What data and labels are available and licensed for use?
 4. Are there latency, throughput, or integration constraints?
 5. What does an alert need to contain?
-6. Is streaming necessary, or is a batch-first prototype sufficient?
+6. What latency and throughput targets should the streaming path meet?
 7. What human review/feedback workflow is in scope?
 
 Do not treat an open question as a confirmed requirement.

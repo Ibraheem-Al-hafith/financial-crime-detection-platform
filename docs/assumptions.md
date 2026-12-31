@@ -6,7 +6,7 @@ Keep assumptions separate from confirmed requirements. Add evidence and update s
 |---|---|---|---|
 | A-01 | AML transaction monitoring is the first use case. | Determines domain, data, labels, and evaluation. | Provisional |
 | A-02 | Synthetic or open data can support a meaningful prototype. | Determines dataset and claims that can be made. | To verify |
-| A-03 | A batch-first implementation may be sufficient before streaming. | Prevents unnecessary infrastructure. | To assess |
+| A-03 | A working batch path comes first; streaming is added on Day 9. | Keeps early work testable. | Planned |
 | A-04 | Transaction-level labels may not be available or may not represent the true detection target. | Changes evaluation design. | To investigate |
 | A-05 | Temporal or graph features may be useful for AML patterns. | Affects feature engineering and compute. | To test |
 | A-06 | The bank team may have a more specific AML or fraud use case. | Could change the project scope and requirements. | Awaiting clarification |
